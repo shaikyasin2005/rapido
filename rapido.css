@@ -1,0 +1,25 @@
+.navbar-brand{
+    margin-left: 5%;
+    margin-right: 20%;
+}
+.downloadapp{
+    border-radius: 20px 20px 0px 20px;
+}
+.sec1{
+    background-color: #f7faff;
+}
+.sec1 h1{
+    font-size: 50px;
+}
+.sec1 p{
+    font-size:25px;
+}
+.sec-2 img{
+    width:95%
+}
+.sec4{
+    background-color: rgb(87, 87, 225);
+}
+.sec5 img:hover{
+    box-shadow: 2px 3px 10px rgb(27, 2, 27);
+}
